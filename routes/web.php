@@ -21,7 +21,6 @@ Route::middleware(['auth'])->group(function () {
     
     // Route untuk semua role
     Route::get('laporan', [LaporanController::class, 'index'])->name('laporan.index');
-    Route::get('laporan/{laporan}', [LaporanController::class, 'show'])->name('laporan.show');
     
     // Route untuk RT dan Kelurahan
     Route::middleware(['role:rt,kelurahan'])->group(function () {
